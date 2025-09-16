@@ -1,0 +1,17 @@
+{
+    "id": 1,
+    "author": "Eke Uchenna",
+    "title": "Principles of Programming",
+    "isbn": 2232,
+    "genre": "Non Fiction",
+    "publisher": "Eke Uchenna Publishers",
+    "year": 2012
+}{
+    "id": 2,
+    "author": "Irene Ezechi",
+    "title": "Intro to Python",
+    "isbn": 34534,
+    "genre": "Non Fiction",
+    "publisher": "IE Prints",
+    "year": 2003
+}
